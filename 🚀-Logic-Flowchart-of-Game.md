@@ -1,6 +1,4 @@
 
-## 🚀 Logic Flowchart
-
 ```mermaid
 flowchart TD
     A([Start]) --> B[Enter player names]
